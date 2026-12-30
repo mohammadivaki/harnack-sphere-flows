@@ -28,7 +28,7 @@ Lean 4 (`v4.37.0`) formalization of *Harnack inequalities for evolving hypersurf
 
 Page numbers refer to *Comm. Anal. Geom.* **26** (2018), no. 5, 1047–1077.
 
-<details open>
+<details>
 <summary>Main declarations</summary>
 
 - **Theorem 1** (p. 1048) · [`theorem_1`](HarnackSphere/HarnackInequalities.lean#L2301)
