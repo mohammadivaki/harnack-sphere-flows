@@ -1,0 +1,19 @@
+name = "harnack_sphere"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["HarnackSphere"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "harnack_flows"
+git = "https://github.com/mohammadivaki/harnack-curvature-flows.git"
+rev = "e2ebf5a359d34fc9aade903a1a60eab513bf96a7"
+
+[[lean_lib]]
+name = "HarnackSphere"
+allowNonModules = true
+leanOptions = { warn.sorry = true, warningAsError = true }
