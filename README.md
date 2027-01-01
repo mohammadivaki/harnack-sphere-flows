@@ -110,7 +110,7 @@ Page numbers refer to *Comm. Anal. Geom.* **26** (2018), no. 5, 1047–1077.
 
 ### Convexity preservation in §6 (`proposition_17`)
 
-The paper deduces Proposition 17 by passing to the polar dual flow (6.1) on $[0, T)$ and invoking Makowski–Scheuer [22, Lemma 4.7] for an upper bound on $\tilde\kappa_i=\kappa_i^{-1}$. Both components are formalized directly in [PreservingConvexity.lean](HarnackSphere/PreservingConvexity.lean): [`polar_duality_sphere`](HarnackSphere/PreservingConvexity.lean#L2757) derives Eq. (6.1) on $\mathbb{S}^{n+1}$ and [`makowski_scheuer_lemma_4_7`](HarnackSphere/PreservingConvexity.lean#L2031) proves the uniform curvature upper bound for the dual expanding flow. In addition, [`uniform_maxInvCurv_bound`](HarnackSphere/PreservingConvexity.lean#L2312) proves the equivalent uniform bound on $\max \kappa_i^{-1}$ directly from the evolution of $b^{ij}$ (`lemma_2_7`), yielding [`proposition_17`](HarnackSphere/PreservingConvexity.lean#L3298) cleanly for any `SmoothSphereFlow` without requiring a separate global immersion lift of the polar on open intervals.
+The paper proves Proposition 17 by polar duality. The Lean proof derives the equivalent curvature bound directly from the evolution of $b^{ij}$. Polar duality and Makowski–Scheuer’s Lemma 4.7 are also formalized separately.
 
 ## Build and Verification
 
